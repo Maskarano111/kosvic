@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-espresso: #4B2410;
+  --color-espresso-dark: #33170A;
+  --color-espresso-soft: #6B3E26;
+  --color-gold: #C49112;
+  --color-gold-light: #DFB13B;
+  --color-gold-deep: #9E730B;
+  --color-cream: #FAF7F2;
+  --color-cream-warm: #F3ECE1;
+  --color-ink: #2C1509;
+
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-script: "Great Vibes", cursive;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #FAF7F2;
+    color: #4B2410;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+@keyframes subtleFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal-up {
+  animation: subtleFadeUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal-up {
+    animation: none;
+  }
+}

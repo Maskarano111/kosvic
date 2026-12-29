@@ -1,0 +1,6 @@
+{
+  "name": "Event By Koosvic",
+  "description": "Make Your Next Event Unforgettable with Koosvic! Luxury event styling, bespoke weddings, organic balloon decor, corporate galas, baby christenings, and fresh florals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
